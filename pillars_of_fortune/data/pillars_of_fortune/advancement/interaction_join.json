@@ -1,0 +1,37 @@
+{
+  "criteria": {
+    "interact": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:interaction"
+          }
+        }
+      }
+    },
+    "attack": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:interaction"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "attack",
+      "interact"
+    ]
+  ],
+  "rewards": {
+    "function": "pillars_of_fortune:party/on_join_interact"
+  }
+}

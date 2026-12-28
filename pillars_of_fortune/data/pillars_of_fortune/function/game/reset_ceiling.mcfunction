@@ -1,0 +1,1 @@
+execute in pillars_of_fortune:main run fill -24 -17 -24 24 -17 24 minecraft:moving_piston

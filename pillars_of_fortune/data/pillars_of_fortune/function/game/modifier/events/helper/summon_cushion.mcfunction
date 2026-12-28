@@ -1,0 +1,16 @@
+$execute at @s[scores={pillars_of_fortune.cushion=0}] align xyz positioned ~0.5 ~ ~0.5 run summon cushion ~ ~ ~ {color:"white",NoAI:true,Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_cushion]}
+$execute at @s[scores={pillars_of_fortune.cushion=1}] align xyz positioned ~0.5 ~ ~0.5 run summon cushion ~ ~ ~ {color:"orange",NoAI:true,Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_cushion]}
+$execute at @s[scores={pillars_of_fortune.cushion=2}] align xyz positioned ~0.5 ~ ~0.5 run summon cushion ~ ~ ~ {color:"magenta",NoAI:true,Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_cushion]}
+$execute at @s[scores={pillars_of_fortune.cushion=3}] align xyz positioned ~0.5 ~ ~0.5 run summon cushion ~ ~ ~ {color:"light_blue",NoAI:true,Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_cushion]}
+$execute at @s[scores={pillars_of_fortune.cushion=4}] align xyz positioned ~0.5 ~ ~0.5 run summon cushion ~ ~ ~ {color:"yellow",NoAI:true,Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_cushion]}
+$execute at @s[scores={pillars_of_fortune.cushion=5}] align xyz positioned ~0.5 ~ ~0.5 run summon cushion ~ ~ ~ {color:"lime",NoAI:true,Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_cushion]}
+$execute at @s[scores={pillars_of_fortune.cushion=6}] align xyz positioned ~0.5 ~ ~0.5 run summon cushion ~ ~ ~ {color:"pink",NoAI:true,Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_cushion]}
+$execute at @s[scores={pillars_of_fortune.cushion=7}] align xyz positioned ~0.5 ~ ~0.5 run summon cushion ~ ~ ~ {color:"gray",NoAI:true,Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_cushion]}
+$execute at @s[scores={pillars_of_fortune.cushion=8}] align xyz positioned ~0.5 ~ ~0.5 run summon cushion ~ ~ ~ {color:"light_gray",NoAI:true,Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_cushion]}
+$execute at @s[scores={pillars_of_fortune.cushion=9}] align xyz positioned ~0.5 ~ ~0.5 run summon cushion ~ ~ ~ {color:"cyan",NoAI:true,Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_cushion]}
+$execute at @s[scores={pillars_of_fortune.cushion=10}] align xyz positioned ~0.5 ~ ~0.5 run summon cushion ~ ~ ~ {color:"purple",NoAI:true,Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_cushion]}
+$execute at @s[scores={pillars_of_fortune.cushion=11}] align xyz positioned ~0.5 ~ ~0.5 run summon cushion ~ ~ ~ {color:"blue",NoAI:true,Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_cushion]}
+$execute at @s[scores={pillars_of_fortune.cushion=12}] align xyz positioned ~0.5 ~ ~0.5 run summon cushion ~ ~ ~ {color:"brown",NoAI:true,Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_cushion]}
+$execute at @s[scores={pillars_of_fortune.cushion=13}] align xyz positioned ~0.5 ~ ~0.5 run summon cushion ~ ~ ~ {color:"green",NoAI:true,Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_cushion]}
+$execute at @s[scores={pillars_of_fortune.cushion=14}] align xyz positioned ~0.5 ~ ~0.5 run summon cushion ~ ~ ~ {color:"red",NoAI:true,Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_cushion]}
+$execute at @s[scores={pillars_of_fortune.cushion=15}] align xyz positioned ~0.5 ~ ~0.5 run summon cushion ~ ~ ~ {color:"black",NoAI:true,Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_cushion]}

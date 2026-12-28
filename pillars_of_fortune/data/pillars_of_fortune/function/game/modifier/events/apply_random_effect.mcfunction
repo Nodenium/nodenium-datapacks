@@ -1,0 +1,40 @@
+tellraw @s {"text":"Gained a random effect!","color":"light_purple"}
+scoreboard objectives add pillars_of_fortune.effect dummy
+execute store result score @s pillars_of_fortune.effect run random value 1..36
+
+effect give @s[scores={pillars_of_fortune.effect=1}] minecraft:speed 15 0
+effect give @s[scores={pillars_of_fortune.effect=2}] minecraft:slowness 15 0
+effect give @s[scores={pillars_of_fortune.effect=3}] minecraft:haste 15 0
+effect give @s[scores={pillars_of_fortune.effect=4}] minecraft:mining_fatigue 15 0
+effect give @s[scores={pillars_of_fortune.effect=5}] minecraft:strength 15 0
+effect give @s[scores={pillars_of_fortune.effect=6}] minecraft:jump_boost 15 0
+effect give @s[scores={pillars_of_fortune.effect=7}] minecraft:nausea 15 0
+effect give @s[scores={pillars_of_fortune.effect=8}] minecraft:regeneration 15 0
+effect give @s[scores={pillars_of_fortune.effect=9}] minecraft:resistance 15 0
+effect give @s[scores={pillars_of_fortune.effect=10}] minecraft:fire_resistance 15 0
+effect give @s[scores={pillars_of_fortune.effect=11}] minecraft:water_breathing 15 0
+effect give @s[scores={pillars_of_fortune.effect=12}] minecraft:invisibility 15 0
+effect give @s[scores={pillars_of_fortune.effect=13}] minecraft:blindness 15 0
+effect give @s[scores={pillars_of_fortune.effect=14}] minecraft:night_vision 15 0
+effect give @s[scores={pillars_of_fortune.effect=15}] minecraft:hunger 15 0
+effect give @s[scores={pillars_of_fortune.effect=16}] minecraft:weakness 15 0
+effect give @s[scores={pillars_of_fortune.effect=17}] minecraft:poison 15 0
+effect give @s[scores={pillars_of_fortune.effect=18}] minecraft:wither 15 0
+effect give @s[scores={pillars_of_fortune.effect=19}] minecraft:health_boost 15 0
+effect give @s[scores={pillars_of_fortune.effect=20}] minecraft:absorption 15 0
+effect give @s[scores={pillars_of_fortune.effect=21}] minecraft:saturation 15 0
+effect give @s[scores={pillars_of_fortune.effect=22}] minecraft:glowing 15 0
+effect give @s[scores={pillars_of_fortune.effect=23}] minecraft:levitation 15 0
+effect give @s[scores={pillars_of_fortune.effect=24}] minecraft:luck 15 0
+effect give @s[scores={pillars_of_fortune.effect=25}] minecraft:unluck 15 0
+effect give @s[scores={pillars_of_fortune.effect=26}] minecraft:slow_falling 15 0
+effect give @s[scores={pillars_of_fortune.effect=27}] minecraft:conduit_power 15 0
+effect give @s[scores={pillars_of_fortune.effect=28}] minecraft:dolphins_grace 15 0
+effect give @s[scores={pillars_of_fortune.effect=29}] minecraft:bad_omen 15 0
+effect give @s[scores={pillars_of_fortune.effect=30}] minecraft:hero_of_the_village 15 0
+effect give @s[scores={pillars_of_fortune.effect=31}] minecraft:darkness 15 0
+effect give @s[scores={pillars_of_fortune.effect=32}] minecraft:trial_omen 15 0
+effect give @s[scores={pillars_of_fortune.effect=33}] minecraft:raid_omen 15 0
+effect give @s[scores={pillars_of_fortune.effect=34}] minecraft:wind_charged 15 0
+effect give @s[scores={pillars_of_fortune.effect=35}] minecraft:weaving 15 0
+effect give @s[scores={pillars_of_fortune.effect=36}] minecraft:oozing 15 0

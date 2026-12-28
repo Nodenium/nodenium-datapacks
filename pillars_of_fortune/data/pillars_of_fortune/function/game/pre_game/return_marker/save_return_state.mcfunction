@@ -1,0 +1,10 @@
+$execute store result entity @e[type=marker,tag=pillars_of_fortune.return,nbt={data:{player_uuid:$(UUID)}},limit=1] data.experience_points int 1 run experience query @s points
+$execute store result entity @e[type=marker,tag=pillars_of_fortune.return,nbt={data:{player_uuid:$(UUID)}},limit=1] data.scale double 1 run attribute @s scale base get
+$execute if entity @s[gamemode=survival] run data modify entity @e[type=marker,tag=pillars_of_fortune.return,nbt={data:{player_uuid:$(UUID)}},limit=1] data.gamemode set value "survival"
+$execute if entity @s[gamemode=creative] run data modify entity @e[type=marker,tag=pillars_of_fortune.return,nbt={data:{player_uuid:$(UUID)}},limit=1] data.gamemode set value "creative"
+$execute if entity @s[gamemode=adventure] run data modify entity @e[type=marker,tag=pillars_of_fortune.return,nbt={data:{player_uuid:$(UUID)}},limit=1] data.gamemode set value "adventure"
+$execute if entity @s[gamemode=spectator] run data modify entity @e[type=marker,tag=pillars_of_fortune.return,nbt={data:{player_uuid:$(UUID)}},limit=1] data.gamemode set value "spectator"
+$execute if data entity @s SpawnDimension run data modify entity @e[type=marker,tag=pillars_of_fortune.return,nbt={data:{player_uuid:$(UUID)}},limit=1] data.spawn_dimension set from entity @s SpawnDimension
+$execute if data entity @s SpawnDimension run data modify entity @e[type=marker,tag=pillars_of_fortune.return,nbt={data:{player_uuid:$(UUID)}},limit=1] data.spawn_x set from entity @s SpawnX
+$execute if data entity @s SpawnDimension run data modify entity @e[type=marker,tag=pillars_of_fortune.return,nbt={data:{player_uuid:$(UUID)}},limit=1] data.spawn_y set from entity @s SpawnY
+$execute if data entity @s SpawnDimension run data modify entity @e[type=marker,tag=pillars_of_fortune.return,nbt={data:{player_uuid:$(UUID)}},limit=1] data.spawn_z set from entity @s SpawnZ

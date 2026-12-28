@@ -1,0 +1,1 @@
+scoreboard players reset #warden_spawned pillars_of_fortune.variables

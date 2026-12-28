@@ -1,0 +1,2 @@
+function pillars_of_fortune:set_random_map
+function pillars_of_fortune:start_game

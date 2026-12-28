@@ -1,0 +1,2 @@
+execute if score #current_player_count pillars_of_fortune.variables matches 2.. run tag @s add pillars_of_fortune.self
+execute as @e[type=marker,tag=pillars_of_fortune.pillar, tag=!pillars_of_fortune.claimed, limit=1,sort=random] run tag @s add pillars_of_fortune.claiming

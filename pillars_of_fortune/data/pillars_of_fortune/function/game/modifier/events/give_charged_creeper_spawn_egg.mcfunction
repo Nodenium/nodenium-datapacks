@@ -1,0 +1,2 @@
+tellraw @s {text:"Given a Charged Creeper Spawn Egg!",color:yellow}
+give @p creeper_spawn_egg[entity_data={id:"minecraft:creeper",powered:1b},item_name="Charged Creeper Spawn Egg",enchantment_glint_override=true] 1

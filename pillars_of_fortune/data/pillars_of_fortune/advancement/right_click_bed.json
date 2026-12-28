@@ -1,0 +1,17 @@
+{
+    "criteria": {
+        "requirement": {
+            "trigger": "minecraft:using_item",
+            "conditions": {
+                "item": {
+                    "predicates": {
+                        "minecraft:custom_data": "{leave_party:true}"
+                    }
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "pillars_of_fortune:party/on_bed_right_clicked"
+    }
+}

@@ -1,0 +1,2 @@
+execute as @a unless score @s pillars_of_fortune.is_in_party matches 1 run tellraw @s {text:"A game of Pillars of Fortune is about to start",color:"yellow"}
+execute as @a unless score @s pillars_of_fortune.is_in_party matches 1 run tellraw @s ["",{text:"[Click to join the game!]",color:"green",click_event:{action:"run_command",command:"/trigger pillars_of_fortune.join"},hover_event:{action:"show_text",value:{text:"Click to join Pillars of Fortune!",color:"green"}}}]

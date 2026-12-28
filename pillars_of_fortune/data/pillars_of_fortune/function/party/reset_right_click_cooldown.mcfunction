@@ -1,0 +1,3 @@
+execute store result score #reset pillars_of_fortune.lobby_item_use_cooldown run time query gametime
+execute as @a if score @s pillars_of_fortune.lobby_item_use_cooldown = #reset pillars_of_fortune.lobby_item_use_cooldown run advancement revoke @s only pillars_of_fortune:right_click_bed
+execute as @a if score @s pillars_of_fortune.lobby_item_use_cooldown = #reset pillars_of_fortune.lobby_item_use_cooldown run advancement revoke @s only pillars_of_fortune:right_click_change_gamemode

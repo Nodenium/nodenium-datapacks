@@ -1,0 +1,43 @@
+tellraw @s {text:"Enchanted every item in your inventory!",color:yellow}
+item modify entity @s inventory.0 {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s inventory.1 {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s inventory.2 {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s inventory.3 {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s inventory.4 {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s inventory.5 {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s inventory.6 {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s inventory.7 {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s inventory.8 {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s inventory.9 {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s inventory.10 {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s inventory.11 {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s inventory.12 {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s inventory.13 {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s inventory.14 {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s inventory.15 {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s inventory.16 {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s inventory.17 {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s inventory.18 {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s inventory.19 {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s inventory.20 {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s inventory.21 {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s inventory.22 {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s inventory.23 {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s inventory.24 {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s inventory.25 {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s inventory.26 {type:"minecraft:enchant_with_levels",levels:30}
+
+item modify entity @s hotbar.0 {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s hotbar.1 {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s hotbar.2 {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s hotbar.3 {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s hotbar.4 {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s hotbar.5 {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s hotbar.6 {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s hotbar.7 {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s hotbar.8 {type:"minecraft:enchant_with_levels",levels:30}
+
+item modify entity @s armor.legs {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s armor.chest {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s armor.feet {type:"minecraft:enchant_with_levels",levels:30}
+item modify entity @s armor.head {type:"minecraft:enchant_with_levels",levels:30}

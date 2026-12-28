@@ -1,0 +1,9 @@
+$execute at @s[scores={pillars_of_fortune.boat=0}] run summon bamboo_raft ~ ~ ~ {NoAI:true,Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_boat]}
+$execute at @s[scores={pillars_of_fortune.boat=1}] run summon oak_boat ~ ~ ~ {NoAI:true,Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_boat]}
+$execute at @s[scores={pillars_of_fortune.boat=2}] run summon spruce_boat ~ ~ ~ {NoAI:true,Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_boat]}
+$execute at @s[scores={pillars_of_fortune.boat=3}] run summon birch_boat ~ ~ ~ {NoAI:true,Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_boat]}
+$execute at @s[scores={pillars_of_fortune.boat=4}] run summon jungle_boat ~ ~ ~ {NoAI:true,Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_boat]}
+$execute at @s[scores={pillars_of_fortune.boat=5}] run summon acacia_boat ~ ~ ~ {NoAI:true,Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_boat]}
+$execute at @s[scores={pillars_of_fortune.boat=6}] run summon dark_oak_boat ~ ~ ~ {NoAI:true,Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_boat]}
+$execute at @s[scores={pillars_of_fortune.boat=7}] run summon cherry_boat ~ ~ ~ {NoAI:true,Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_boat]}
+$execute at @s[scores={pillars_of_fortune.boat=8}] run summon pale_oak_boat ~ ~ ~ {NoAI:true,Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_boat]}

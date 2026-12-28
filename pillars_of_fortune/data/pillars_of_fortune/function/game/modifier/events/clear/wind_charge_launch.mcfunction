@@ -1,0 +1,1 @@
+kill @e[type=armor_stand,tag=pillars_of_fortune.wind_charge_sacrifice]

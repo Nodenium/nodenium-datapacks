@@ -1,0 +1,3 @@
+tellraw @s[scores={pillars_of_fortune.preferred_gamemode=0}] [{text: "You voted for: ", color:"yellow"}, {text: "Classic",color:"green"}]
+tellraw @s[scores={pillars_of_fortune.preferred_gamemode=1}] [{text: "You voted for: ", color:"yellow"}, {text: "Apocalypse",color:"light_purple"}]
+tellraw @s[scores={pillars_of_fortune.preferred_gamemode=2}] [{text: "You voted for: ", color:"yellow"}, {text: "One Slot",color:"gold"}]

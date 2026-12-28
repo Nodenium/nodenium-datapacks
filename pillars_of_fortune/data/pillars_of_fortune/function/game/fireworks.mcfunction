@@ -1,0 +1,10 @@
+scoreboard players add #firework_id pillars_of_fortune.variables 1
+
+execute as @a[scores={pillars_of_fortune.is_alive=1..}] at @s if score #firework_id pillars_of_fortune.variables matches 1 run summon firework_rocket ~ ~4 ~ {LifeTime:20,FireworksItem:{id:firework_rocket,count:1,components:{fireworks:{flight_duration:2,explosions:[{shape:"large_ball",has_twinkle:true,has_trail:false,colors:[I;11743532,8073150]}]}}}}
+execute as @a[scores={pillars_of_fortune.is_alive=1..}] at @s if score #firework_id pillars_of_fortune.variables matches 2 run summon firework_rocket ~ ~4 ~ {LifeTime:20,FireworksItem:{id:firework_rocket,count:1,components:{fireworks:{flight_duration:2,explosions:[{shape:"large_ball",has_twinkle:true,has_trail:false,colors:[I;2651799,14188952]}]}}}}
+execute as @a[scores={pillars_of_fortune.is_alive=1..}] at @s if score #firework_id pillars_of_fortune.variables matches 3 run summon firework_rocket ~ ~4 ~ {LifeTime:20,FireworksItem:{id:firework_rocket,count:1,components:{fireworks:{flight_duration:2,explosions:[{shape:"large_ball",has_twinkle:true,has_trail:false,colors:[I;14602026,6719955]}]}}}}
+execute as @a[scores={pillars_of_fortune.is_alive=1..}] at @s if score #firework_id pillars_of_fortune.variables matches 4 run summon firework_rocket ~ ~4 ~ {LifeTime:20,FireworksItem:{id:firework_rocket,count:1,components:{fireworks:{flight_duration:2,explosions:[{shape:"large_ball",has_twinkle:true,has_trail:false,colors:[I;15435844,12801229]}]}}}}
+execute as @a[scores={pillars_of_fortune.is_alive=1..}] at @s if score #firework_id pillars_of_fortune.variables matches 5 run summon firework_rocket ~ ~4 ~ {LifeTime:20,FireworksItem:{id:firework_rocket,count:1,components:{fireworks:{flight_duration:2,explosions:[{shape:"large_ball",has_twinkle:true,has_trail:false,colors:[I;11743532,8073150]}]}}}}
+
+execute if score #firework_id pillars_of_fortune.variables matches 5.. run scoreboard players set #firework_id pillars_of_fortune.variables 0
+execute if score #firework_id pillars_of_fortune.variables matches 1..4 run schedule function pillars_of_fortune:game/fireworks 20t

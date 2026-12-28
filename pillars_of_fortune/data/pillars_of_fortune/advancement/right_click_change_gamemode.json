@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "predicates": {
+            "minecraft:custom_data": "{change_gamemode:true}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "pillars_of_fortune:party/on_change_gamemode_right_clicked"
+  }
+}

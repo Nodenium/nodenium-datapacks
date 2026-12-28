@@ -1,0 +1,16 @@
+$execute at @s[scores={pillars_of_fortune.happy_ghast=0}] run summon happy_ghast ~ ~ ~ {Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_happy_ghast],equipment:{body:{id:"minecraft:white_harness"}}}
+$execute at @s[scores={pillars_of_fortune.happy_ghast=1}] run summon happy_ghast ~ ~ ~ {Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_happy_ghast],equipment:{body:{id:"minecraft:gray_harness"}}}
+$execute at @s[scores={pillars_of_fortune.happy_ghast=2}] run summon happy_ghast ~ ~ ~ {Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_happy_ghast],equipment:{body:{id:"minecraft:dark_gray_harness"}}}
+$execute at @s[scores={pillars_of_fortune.happy_ghast=3}] run summon happy_ghast ~ ~ ~ {Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_happy_ghast],equipment:{body:{id:"minecraft:black_harness"}}}
+$execute at @s[scores={pillars_of_fortune.happy_ghast=4}] run summon happy_ghast ~ ~ ~ {Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_happy_ghast],equipment:{body:{id:"minecraft:brown_harness"}}}
+$execute at @s[scores={pillars_of_fortune.happy_ghast=5}] run summon happy_ghast ~ ~ ~ {Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_happy_ghast],equipment:{body:{id:"minecraft:red_harness"}}}
+$execute at @s[scores={pillars_of_fortune.happy_ghast=6}] run summon happy_ghast ~ ~ ~ {Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_happy_ghast],equipment:{body:{id:"minecraft:orange_harness"}}}
+$execute at @s[scores={pillars_of_fortune.happy_ghast=7}] run summon happy_ghast ~ ~ ~ {Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_happy_ghast],equipment:{body:{id:"minecraft:yellow_harness"}}}
+$execute at @s[scores={pillars_of_fortune.happy_ghast=8}] run summon happy_ghast ~ ~ ~ {Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_happy_ghast],equipment:{body:{id:"minecraft:lime_harness"}}}
+$execute at @s[scores={pillars_of_fortune.happy_ghast=9}] run summon happy_ghast ~ ~ ~ {Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_happy_ghast],equipment:{body:{id:"minecraft:green_harness"}}}
+$execute at @s[scores={pillars_of_fortune.happy_ghast=10}] run summon happy_ghast ~ ~ ~ {Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_happy_ghast],equipment:{body:{id:"minecraft:cyan_harness"}}}
+$execute at @s[scores={pillars_of_fortune.happy_ghast=11}] run summon happy_ghast ~ ~ ~ {Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_happy_ghast],equipment:{body:{id:"minecraft:light_blue_harness"}}}
+$execute at @s[scores={pillars_of_fortune.happy_ghast=12}] run summon happy_ghast ~ ~ ~ {Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_happy_ghast],equipment:{body:{id:"minecraft:blue_harness"}}}
+$execute at @s[scores={pillars_of_fortune.happy_ghast=13}] run summon happy_ghast ~ ~ ~ {Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_happy_ghast],equipment:{body:{id:"minecraft:purple_harness"}}}
+$execute at @s[scores={pillars_of_fortune.happy_ghast=14}] run summon happy_ghast ~ ~ ~ {Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_happy_ghast],equipment:{body:{id:"minecraft:magenta_harness"}}}
+$execute at @s[scores={pillars_of_fortune.happy_ghast=15}] run summon happy_ghast ~ ~ ~ {Rotation:$(rotation),Tags:[pillars_of_fortune.unclaimed_happy_ghast],equipment:{body:{id:"minecraft:pink_harness"}}}

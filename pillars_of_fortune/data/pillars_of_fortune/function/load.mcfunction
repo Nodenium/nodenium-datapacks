@@ -1,0 +1,16 @@
+scoreboard objectives add pillars_of_fortune.variables dummy
+scoreboard objectives add pillars_of_fortune.just_joined_server minecraft.custom:minecraft.leave_game
+scoreboard objectives add pillars_of_fortune.deaths deathCount
+
+scoreboard objectives add pillars_of_fortune.is_in_party dummy
+scoreboard objectives add pillars_of_fortune.is_alive dummy
+scoreboard objectives add pillars_of_fortune.is_online dummy
+scoreboard objectives add pillars_of_fortune.lobby_item_use_cooldown dummy
+scoreboard objectives add pillars_of_fortune.leave_party_timer dummy
+scoreboard objectives add pillars_of_fortune.preferred_gamemode dummy
+
+scoreboard objectives add pillars_of_fortune.join trigger
+scoreboard players enable @a pillars_of_fortune.join
+
+scoreboard objectives add pillars_of_fortune.leave trigger
+scoreboard players enable @a pillars_of_fortune.leave
