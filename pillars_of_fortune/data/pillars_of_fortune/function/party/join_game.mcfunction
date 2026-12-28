@@ -8,6 +8,7 @@ tellraw @a[scores={pillars_of_fortune.is_in_party=1..}] ["",{"selector":"@s","co
 
 function pillars_of_fortune:party/check_if_game_can_start
 
+execute in pillars_of_fortune:main run spawnpoint @s 0 -16 0
 execute as @s run attribute @s minecraft:fall_damage_multiplier base set 0
 gamemode adventure
 clear
