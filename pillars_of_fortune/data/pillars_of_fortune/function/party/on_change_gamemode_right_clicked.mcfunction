@@ -7,5 +7,6 @@ execute unless score #pre_game_active pillars_of_fortune.variables matches 1 run
 scoreboard players add @s pillars_of_fortune.preferred_gamemode 1
 scoreboard players set @s[scores={pillars_of_fortune.preferred_gamemode=3..}] pillars_of_fortune.preferred_gamemode 0
 
+playsound minecraft:ui.button.click record @s ~ ~ ~ 0.6 2
 function pillars_of_fortune:game/pre_game/items/set_change_gamemode_item
 function pillars_of_fortune:game/pre_game/items/gamemode_voted_message
