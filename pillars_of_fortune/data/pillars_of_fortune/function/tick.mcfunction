@@ -11,4 +11,4 @@ execute if score #game_active pillars_of_fortune.variables matches 1 in pillars_
 execute if score #pre_game_active pillars_of_fortune.variables matches 1 in pillars_of_fortune:main run function pillars_of_fortune:game/pre_game/tick_pregame
 
 execute unless entity @e[type=marker,tag=pillars_of_fortune.world_spawn, distance=..0.9] run kill @e[type=marker,tag=pillars_of_fortune.world_spawn]
-execute unless entity @e[type=marker,tag=pillars_of_fortune.world_spawn] run summon marker ~ ~ ~ {Tags: ["pillars_of_fortune.world_spawn"]}
+execute if entity @e[type=marker,tag=pillars_of_fortune.world_spawn, distance=0.9..] run summon marker ~ ~ ~ {Tags: ["pillars_of_fortune.world_spawn"]}
