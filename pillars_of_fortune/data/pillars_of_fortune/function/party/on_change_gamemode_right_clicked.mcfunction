@@ -2,7 +2,7 @@ execute store result score @s pillars_of_fortune.lobby_item_use_cooldown run tim
 scoreboard players add @s pillars_of_fortune.lobby_item_use_cooldown 6
 schedule function pillars_of_fortune:party/reset_right_click_cooldown 6t append
 
-execute unless score $pre_game_active pillars_of_fortune.variables matches 1 run return 0
+execute unless score #pre_game_active pillars_of_fortune.variables matches 1 run return 0
 
 scoreboard players add @s pillars_of_fortune.preferred_gamemode 1
 scoreboard players set @s[scores={pillars_of_fortune.preferred_gamemode=3..}] pillars_of_fortune.preferred_gamemode 0
