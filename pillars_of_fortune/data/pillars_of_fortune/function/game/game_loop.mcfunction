@@ -7,7 +7,7 @@ execute if score #timer pillars_of_fortune.variables matches ..0 if score #game_
 execute if score #timer pillars_of_fortune.variables matches ..0 if score #game_ticks pillars_of_fortune.variables matches ..-1 if score #tnt_timer pillars_of_fortune.variables matches ..0 as @a[scores={pillars_of_fortune.is_in_party=1.., pillars_of_fortune.is_alive=1..}] at @s run function pillars_of_fortune:game/sudden_death/bomb_player
 execute if score #timer pillars_of_fortune.variables matches ..0 if score #game_ticks pillars_of_fortune.variables matches ..-1 if score #tnt_timer pillars_of_fortune.variables matches ..0 run scoreboard players set #tnt_timer pillars_of_fortune.variables 2
 # Reset bar when empty
-execute if score #timer pillars_of_fortune.variables matches ..0 as @a[scores={pillars_of_fortune.is_in_party=1.., pillars_of_fortune.is_alive=1..}] run function pillars_of_fortune:game/give_item
+execute if score #timer pillars_of_fortune.variables matches ..0 as @a[scores={pillars_of_fortune.is_in_party=1.., pillars_of_fortune.is_alive=1..}] run function pillars_of_fortune:game/give_random_item
 execute if score #timer pillars_of_fortune.variables matches ..0 run scoreboard players add #cycle pillars_of_fortune.variables 1
 execute if score #timer pillars_of_fortune.variables matches ..0 run scoreboard players set #timer pillars_of_fortune.variables 10
 
