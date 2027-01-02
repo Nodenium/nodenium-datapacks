@@ -7,7 +7,7 @@ scoreboard players set #pre_game_active pillars_of_fortune.variables 0
 
 # difficulty normal
 clear @a[scores={pillars_of_fortune.is_in_party=1.., pillars_of_fortune.is_alive=1..}]
-effect give @a[scores={pillars_of_fortune.is_in_party=1.., pillars_of_fortune.is_alive=1..}] minecraft:glowing infinite 0 true
+
 # execute as @a to surpress command feedback
 execute as @a[scores={pillars_of_fortune.is_in_party=1.., pillars_of_fortune.is_alive=1..}] run gamemode survival @s
 execute at @e[type=marker,tag=pillars_of_fortune.pillar] in pillars_of_fortune:main run function pillars_of_fortune:game/pre_game/cages/remove_cages
@@ -32,5 +32,7 @@ execute as @r[scores={pillars_of_fortune.is_in_party=1..}] run scoreboard player
 execute if score #selected_gamemode pillars_of_fortune.variables matches 0 run tellraw @a[scores={pillars_of_fortune.is_in_party=1.., pillars_of_fortune.is_alive=1..}] [{"text":"Selected gamemode: ","color":"yellow"},{"text":"Classic","color":"green"},{"text":"!","color":"yellow"}]
 execute if score #selected_gamemode pillars_of_fortune.variables matches 1 run tellraw @a[scores={pillars_of_fortune.is_in_party=1.., pillars_of_fortune.is_alive=1..}] [{"text":"Selected gamemode: ","color":"yellow"},{"text":"Apocalpyse","color":"light_purple"},{"text":"!","color":"yellow"}]
 execute if score #selected_gamemode pillars_of_fortune.variables matches 2 run tellraw @a[scores={pillars_of_fortune.is_in_party=1.., pillars_of_fortune.is_alive=1..}] [{"text":"Selected gamemode: ","color":"yellow"},{"text":"One Slot","color":"gold"},{"text":"!","color":"yellow"}]
+
+execute if score #selected_gamemode pillars_of_fortune.variables matches 1 run effect give @a[scores={pillars_of_fortune.is_in_party=1.., pillars_of_fortune.is_alive=1..}] minecraft:glowing infinite 0 true
 
 execute unless score #selected_gamemode pillars_of_fortune.variables matches 2 run function pillars_of_fortune:game/game_loop
