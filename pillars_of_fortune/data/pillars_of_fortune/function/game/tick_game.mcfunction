@@ -21,7 +21,7 @@ execute if score #selected_gamemode pillars_of_fortune.variables matches 1 run f
 
 execute if score #selected_gamemode pillars_of_fortune.variables matches 2 as @a[scores={pillars_of_fortune.is_alive=1}] run function pillars_of_fortune:game/modifier/one_slot/enforce_locked_slots
 execute if score #selected_gamemode pillars_of_fortune.variables matches 2 in pillars_of_fortune:main run kill @e[type=minecraft:item]
-execute if score #selected_gamemode pillars_of_fortune.variables matches 2 as @a[scores={pillars_of_fortune.is_alive=1}] at @s unless items entity @s hotbar.0 * run function pillars_of_fortune:game/give_item
+execute if score #selected_gamemode pillars_of_fortune.variables matches 2 as @a[scores={pillars_of_fortune.is_alive=1}] at @s unless items entity @s hotbar.0 * run function pillars_of_fortune:game/give_random_item
 
 # function pillars_of_fortune:game/modifier/random_block_spawning/place_random_block
 # function pillars_of_fortune:game/modifier/random_block_spawning/place_random_block
