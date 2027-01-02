@@ -16,7 +16,7 @@ execute as @a[scores={pillars_of_fortune.is_in_party=1.., pillars_of_fortune.is_
 kill @e[type=marker,tag=pillars_of_fortune.pillar]
 
 # total game ticks
-scoreboard players set #800 pillars_of_fortune.variables 800
+scoreboard players set #1000 pillars_of_fortune.variables 1000
 scoreboard players operation #game_ticks pillars_of_fortune.variables = #current_player_count pillars_of_fortune.variables
 scoreboard players operation #game_ticks pillars_of_fortune.variables *= #800 pillars_of_fortune.variables
 

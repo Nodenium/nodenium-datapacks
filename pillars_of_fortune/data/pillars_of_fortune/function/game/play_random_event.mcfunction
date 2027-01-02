@@ -39,9 +39,9 @@ execute if score #event_id pillars_of_fortune.variables matches 37 as @a[scores=
 execute if score #event_id pillars_of_fortune.variables matches 38 as @a[scores={pillars_of_fortune.is_alive=1}] at @s run function pillars_of_fortune:game/modifier/events/summon_charged_creeper
 execute if score #event_id pillars_of_fortune.variables matches 39 as @a[scores={pillars_of_fortune.is_alive=1}] at @s run function pillars_of_fortune:game/modifier/events/give_respawn_anchor
 execute if score #event_id pillars_of_fortune.variables matches 40 as @a[scores={pillars_of_fortune.is_alive=1}] at @s run function pillars_of_fortune:game/modifier/events/give_end_crystal
-execute if score #event_id pillars_of_fortune.variables matches 41 as @a[scores={pillars_of_fortune.is_alive=1}] at @s run function pillars_of_fortune:game/modifier/events/summon_arrow_rain
+# execute if score #event_id pillars_of_fortune.variables matches 41 as @a[scores={pillars_of_fortune.is_alive=1}] at @s run function pillars_of_fortune:game/modifier/events/summon_arrow_rain
 
 # execute if score #event_id pillars_of_fortune.variables matches 30 as @a[scores={pillars_of_fortune.is_alive=1}] at @s run function pillars_of_fortune:game/modifier/events/summon_and_ride_happy_ghast
 # execute if score #event_id pillars_of_fortune.variables matches 30 as @a[scores={pillars_of_fortune.is_alive=1}] at @s run function pillars_of_fortune:game/modifier/events/summon_one_warden
 # execute if score #event_id pillars_of_fortune.variables matches 26 as @a[scores={pillars_of_fortune.is_alive=1}] at @s run function pillars_of_fortune:game/modifier/events/summon_giant
-execute store result score #event_id pillars_of_fortune.variables run random value 1..41
+execute store result score #event_id pillars_of_fortune.variables run random value 1..40
